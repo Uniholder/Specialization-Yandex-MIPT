@@ -115,10 +115,7 @@ dmypy.json
 # other stuff
 .DS_Store
 .idea/
-jupyter_english/assignments_demo/_build/
-jupyter_english/assignments_demo/_config.yml
-jupyter_english/assignments_demo/_toc.yml
-jupyter_english/assignments_demo/landing-page.md
+6_Final_projects/1_user_identification/vowpal_wabbit/data/imdb_reviews
 
 # this is created by run_jupyter.sh or .cmd scripts
 home
